@@ -6,14 +6,14 @@
 ## v1 Requirements
 
 ### Foundation & UI
-- [ ] **CORE-01**: Setup Next.js App Router with Tailwind CSS
-- [ ] **CORE-02**: Implement global design tokens (colors, typography) matching iHerb's look
+- [x] **CORE-01**: Setup Next.js App Router with Tailwind CSS
+- [x] **CORE-02**: Implement global design tokens (colors, typography) matching iHerb's look
 - [ ] **CORE-03**: Create reusable UI components (Buttons, Cards, Modals)
 
 ### Header & Navigation
-- [ ] **NAV-01**: Implement high-fidelity Header with logo, search bar (UI), and utility links
-- [ ] **NAV-02**: Implement multi-level navigation menu mirroring iHerb's category structure
-- [ ] **NAV-03**: Setup client-side routing for Homepage, PLP, and PDP
+- [x] **NAV-01**: Implement high-fidelity Header with logo, search bar (UI), and utility links
+- [x] **NAV-02**: Implement multi-level navigation menu mirroring iHerb's category structure
+- [x] **NAV-03**: Setup client-side routing for Homepage, PLP, and PDP
 
 ### Homepage
 - [ ] **HOME-01**: Implement Hero banner section with iHerb-style carousels
@@ -54,11 +54,11 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| CORE-01 | Phase 1 | Pending |
-| CORE-02 | Phase 1 | Pending |
-| NAV-01 | Phase 1 | Pending |
-| NAV-02 | Phase 1 | Pending |
-| NAV-03 | Phase 1 | Pending |
+| CORE-01 | Phase 1 | Complete |
+| CORE-02 | Phase 1 | Complete |
+| NAV-01 | Phase 1 | Complete |
+| NAV-02 | Phase 1 | Complete |
+| NAV-03 | Phase 1 | Complete |
 | HOME-01 | Phase 2 | Pending |
 | HOME-02 | Phase 2 | Pending |
 | HOME-03 | Phase 2 | Pending |

@@ -6,7 +6,7 @@ This roadmap outlines the journey to build a high-fidelity, visually-accurate de
 
 ## Phases
 
-- [ ] **Phase 1: Foundation & Header** - Core project setup and high-fidelity Header recreation.
+- [x] **Phase 1: Foundation & Header** - Core project setup and high-fidelity Header recreation.
 - [ ] **Phase 2: Homepage Experience** - Implementation of hero banners and product sections.
 - [ ] **Phase 3: Product Discovery (PLP)** - Product Listing Page with filters and grid.
 - [ ] **Phase 4: Selection & Cart (PDP)** - Product Detail Page and local cart state.
@@ -25,8 +25,8 @@ This roadmap outlines the journey to build a high-fidelity, visually-accurate de
 **Plans**: 2 plans
 
 Plans:
-- [ ] 01-01: Project scaffolding and global design tokens.
-- [ ] 01-02: High-fidelity Header and Navigation implementation.
+- [x] 01-01: Project scaffolding and global design tokens.
+- [x] 01-02: High-fidelity Header and Navigation implementation.
 
 ### Phase 2: Homepage Experience
 **Goal**: Complete the "front door" of the demo with iHerb's signature homepage sections.
@@ -73,7 +73,7 @@ Plans:
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & Header | 0/2 | Not started | - |
+| 1. Foundation & Header | 2/2 | Complete | 2026-04-30 |
 | 2. Homepage Experience | 0/2 | Not started | - |
 | 3. Product Discovery (PLP) | 0/1 | Not started | - |
 | 4. Selection & Cart (PDP) | 0/2 | Not started | - |

@@ -1,0 +1,82 @@
+# Requirements: iHerb Clone Demo
+
+**Defined:** 2026-04-30
+**Core Value:** Provide a high-fidelity, visually-accurate representation of the iHerb user experience with smooth navigation across key shopping pages.
+
+## v1 Requirements
+
+### Foundation & UI
+- [ ] **CORE-01**: Setup Next.js App Router with Tailwind CSS
+- [ ] **CORE-02**: Implement global design tokens (colors, typography) matching iHerb's look
+- [ ] **CORE-03**: Create reusable UI components (Buttons, Cards, Modals)
+
+### Header & Navigation
+- [ ] **NAV-01**: Implement high-fidelity Header with logo, search bar (UI), and utility links
+- [ ] **NAV-02**: Implement multi-level navigation menu mirroring iHerb's category structure
+- [ ] **NAV-03**: Setup client-side routing for Homepage, PLP, and PDP
+
+### Homepage
+- [ ] **HOME-01**: Implement Hero banner section with iHerb-style carousels
+- [ ] **HOME-02**: Implement "Trending Now" product section with grid layout
+- [ ] **HOME-03**: Implement "Best Sellers" product section
+- [ ] **HOME-04**: Implement promotional banners and footer
+
+### Product Listing Page (PLP)
+- [ ] **PLP-01**: Implement filter sidebar UI (Categories, Price, Brand)
+- [ ] **PLP-02**: Implement product grid displaying mock product data
+- [ ] **PLP-03**: Implement sorting and pagination UI
+
+### Product Detail Page (PDP)
+- [ ] **PDP-01**: Implement product image gallery and basic zoom
+- [ ] **PDP-02**: Implement product information (title, price, ratings, description)
+- [ ] **PDP-03**: Implement "Add to Cart" and "Buy Now" controls
+
+### Cart & State
+- [ ] **CART-01**: Implement local state for shopping cart (add/remove items)
+- [ ] **CART-02**: Implement Cart drawer or page UI with item summary and total
+
+## v2 Requirements
+- **AUTH-01**: User login and account management
+- **CHECK-01**: Full checkout flow with payment integration
+- **SRCH-01**: Real-time search with backend integration
+- **RVW-01**: Real user reviews and rating submission
+
+## Out of Scope
+
+| Feature | Reason |
+|---------|--------|
+| Payment Processing | Too complex for a visual demo |
+| User Authentication | Not required for a structural clone |
+| Real Search Backend | Mock data is sufficient for UI demo |
+| Mobile App | Focus is on web-first high-fidelity demo |
+
+## Traceability
+
+| Requirement | Phase | Status |
+|-------------|-------|--------|
+| CORE-01 | Phase 1 | Pending |
+| CORE-02 | Phase 1 | Pending |
+| NAV-01 | Phase 1 | Pending |
+| NAV-02 | Phase 1 | Pending |
+| NAV-03 | Phase 1 | Pending |
+| HOME-01 | Phase 2 | Pending |
+| HOME-02 | Phase 2 | Pending |
+| HOME-03 | Phase 2 | Pending |
+| HOME-04 | Phase 2 | Pending |
+| PLP-01 | Phase 3 | Pending |
+| PLP-02 | Phase 3 | Pending |
+| PLP-03 | Phase 3 | Pending |
+| PDP-01 | Phase 4 | Pending |
+| PDP-02 | Phase 4 | Pending |
+| PDP-03 | Phase 4 | Pending |
+| CART-01 | Phase 5 | Pending |
+| CART-02 | Phase 5 | Pending |
+
+**Coverage:**
+- v1 requirements: 17 total
+- Mapped to phases: 17
+- Unmapped: 0 ✓
+
+---
+*Requirements defined: 2026-04-30*
+*Last updated: 2026-04-30 after initialization*

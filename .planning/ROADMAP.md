@@ -74,7 +74,7 @@ Plans:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation & Header | 2/2 | Complete | 2026-04-30 |
-| 2. Homepage Experience | 0/2 | Not started | - |
+| 2. Homepage Experience | 2/2 | Complete | 2026-04-30 |
 | 3. Product Discovery (PLP) | 0/1 | Not started | - |
 | 4. Selection & Cart (PDP) | 0/2 | Not started | - |
 

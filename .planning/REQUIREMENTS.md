@@ -16,10 +16,10 @@
 - [x] **NAV-03**: Setup client-side routing for Homepage, PLP, and PDP
 
 ### Homepage
-- [ ] **HOME-01**: Implement Hero banner section with iHerb-style carousels
-- [ ] **HOME-02**: Implement "Trending Now" product section with grid layout
-- [ ] **HOME-03**: Implement "Best Sellers" product section
-- [ ] **HOME-04**: Implement promotional banners and footer
+- [x] **HOME-01**: Implement Hero banner section with iHerb-style carousels
+- [x] **HOME-02**: Implement "Trending Now" product section with grid layout
+- [x] **Phase 2: Homepage Experience** - Implementation of hero banners and product sections.
+- [x] **HOME-04**: Implement promotional banners and footer
 
 ### Product Listing Page (PLP)
 - [ ] **PLP-01**: Implement filter sidebar UI (Categories, Price, Brand)
@@ -59,10 +59,10 @@
 | NAV-01 | Phase 1 | Complete |
 | NAV-02 | Phase 1 | Complete |
 | NAV-03 | Phase 1 | Complete |
-| HOME-01 | Phase 2 | Pending |
-| HOME-02 | Phase 2 | Pending |
-| HOME-03 | Phase 2 | Pending |
-| HOME-04 | Phase 2 | Pending |
+| HOME-01 | Phase 2 | Complete |
+| HOME-02 | Phase 2 | Complete |
+| HOME-03 | Phase 2 | Complete |
+| HOME-04 | Phase 2 | Complete |
 | PLP-01 | Phase 3 | Pending |
 | PLP-02 | Phase 3 | Pending |
 | PLP-03 | Phase 3 | Pending |

@@ -15,6 +15,8 @@ interface ProductCardProps {
   discount?: string;
 }
 
+import { useCart } from '@/context/CartContext';
+
 export default function ProductCard({ 
   id, 
   name, 
@@ -24,6 +26,14 @@ export default function ProductCard({
   reviews, 
   discount 
 }: ProductCardProps) {
+  const { addToCart } = useCart();
+
+  const handleAddToCart = (e: React.MouseEvent) => {
+    e.preventDefault();
+    e.stopPropagation();
+    addToCart({ id, name, price });
+  };
+
   return (
     <div className="bg-white p-4 rounded-lg border border-transparent hover:border-gray-200 hover:shadow-lg transition-all group flex flex-col h-full relative">
       {/* Discount Badge */}
@@ -35,7 +45,7 @@ export default function ProductCard({
 
       {/* Product Image Placeholder */}
       <Link href={`/p/${id}`} className="block aspect-square w-full bg-gray-50 rounded-md mb-4 overflow-hidden relative">
-        <div className="absolute inset-0 flex items-center justify-center text-gray-300 font-bold text-xs uppercase">
+        <div className="absolute inset-0 flex items-center justify-center text-gray-300 font-bold text-xs uppercase text-center p-4">
           Product Image
         </div>
       </Link>
@@ -64,7 +74,10 @@ export default function ProductCard({
       </div>
 
       {/* Add to Cart Button */}
-      <button className="mt-4 w-full bg-brand-green text-white py-2 rounded font-bold text-sm flex items-center justify-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+      <button 
+        onClick={handleAddToCart}
+        className="mt-4 w-full bg-brand-green text-white py-2 rounded font-bold text-sm flex items-center justify-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity"
+      >
         <ShoppingCart size={16} />
         Add to Cart
       </button>

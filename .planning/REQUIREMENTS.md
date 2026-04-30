@@ -18,13 +18,13 @@
 ### Homepage
 - [x] **HOME-01**: Implement Hero banner section with iHerb-style carousels
 - [x] **HOME-02**: Implement "Trending Now" product section with grid layout
-- [x] **Phase 2: Homepage Experience** - Implementation of hero banners and product sections.
+- [x] **HOME-03**: Implement "Best Sellers" product section
 - [x] **HOME-04**: Implement promotional banners and footer
 
 ### Product Listing Page (PLP)
-- [ ] **PLP-01**: Implement filter sidebar UI (Categories, Price, Brand)
-- [ ] **PLP-02**: Implement product grid displaying mock product data
-- [ ] **PLP-03**: Implement sorting and pagination UI
+- [x] **PLP-01**: Implement filter sidebar UI (Categories, Price, Brand)
+- [x] **PLP-02**: Implement product grid displaying mock product data
+- [x] **PLP-03**: Implement sorting and pagination UI
 
 ### Product Detail Page (PDP)
 - [ ] **PDP-01**: Implement product image gallery and basic zoom
@@ -63,9 +63,9 @@
 | HOME-02 | Phase 2 | Complete |
 | HOME-03 | Phase 2 | Complete |
 | HOME-04 | Phase 2 | Complete |
-| PLP-01 | Phase 3 | Pending |
-| PLP-02 | Phase 3 | Pending |
-| PLP-03 | Phase 3 | Pending |
+| PLP-01 | Phase 3 | Complete |
+| PLP-02 | Phase 3 | Complete |
+| PLP-03 | Phase 3 | Complete |
 | PDP-01 | Phase 4 | Pending |
 | PDP-02 | Phase 4 | Pending |
 | PDP-03 | Phase 4 | Pending |

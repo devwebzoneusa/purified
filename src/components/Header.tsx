@@ -4,7 +4,11 @@ import React from 'react';
 import { Search, ShoppingCart, User, Globe, Menu } from 'lucide-react';
 import Link from 'next/link';
 
+import { useCart } from '@/context/CartContext';
+
 export default function Header() {
+  const { cartCount } = useCart();
+
   return (
     <header className="w-full bg-white border-b border-gray-200 sticky top-0 z-50">
       {/* Top Bar */}
@@ -49,7 +53,11 @@ export default function Header() {
           <Link href="/cart" className="flex items-center gap-1 hover:text-brand-green transition-colors relative">
             <div className="relative">
               <ShoppingCart size={22} />
-              <span className="absolute -top-2 -right-2 bg-brand-orange text-white text-[10px] font-bold rounded-full w-4 h-4 flex items-center justify-center">0</span>
+              {cartCount > 0 && (
+                <span className="absolute -top-2 -right-2 bg-brand-orange text-white text-[10px] font-bold rounded-full w-4 h-4 flex items-center justify-center">
+                  {cartCount}
+                </span>
+              )}
             </div>
           </Link>
         </div>

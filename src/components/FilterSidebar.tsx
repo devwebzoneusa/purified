@@ -64,7 +64,12 @@ export default function FilterSidebar() {
                 <input type="number" placeholder="Min" className="w-full border border-gray-200 rounded px-2 py-1 text-xs focus:border-brand-green outline-none" />
                 <span className="text-gray-400">-</span>
                 <input type="number" placeholder="Max" className="w-full border border-gray-200 rounded px-2 py-1 text-xs focus:border-brand-green outline-none" />
-                <button className="bg-gray-100 px-3 py-1 rounded text-xs font-bold text-text-main hover:bg-gray-200 uppercase">Go</button>
+                <button 
+                  onClick={() => alert("Price filtering coming soon")}
+                  className="bg-gray-100 px-3 py-1 rounded text-xs font-bold text-text-main hover:bg-gray-200 uppercase"
+                >
+                  Go
+                </button>
               </div>
             )}
 

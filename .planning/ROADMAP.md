@@ -76,7 +76,7 @@ Plans:
 | 1. Foundation & Header | 2/2 | Complete | 2026-04-30 |
 | 2. Homepage Experience | 2/2 | Complete | 2026-04-30 |
 | 3. Product Discovery (PLP) | 1/1 | Complete | 2026-04-30 |
-| 4. Selection & Cart (PDP) | 0/2 | Not started | - |
+| 4. Selection & Cart (PDP) | 2/2 | Complete | 2026-04-30 |
 
 ---
 *Roadmap defined: 2026-04-30*

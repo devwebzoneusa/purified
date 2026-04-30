@@ -23,10 +23,13 @@ const mockProduct = {
 };
 
 export default function ProductPage({ params }: { params: Promise<{ id: string }> }) {
-  const { id } = use(params);
+  const resolvedParams = use(params);
+  const { id } = resolvedParams;
   const { addToCart } = useCart();
 
-  const product = { ...mockProduct, id }; // Use actual ID from URL
+  if (!id) return <div className="p-20 text-center font-bold">Loading product data...</div>;
+
+  const product = { ...mockProduct, id }; 
 
   return (
     <div className="container mx-auto px-4 max-w-[1440px] py-8 lg:py-12">
@@ -105,7 +108,10 @@ export default function ProductPage({ params }: { params: Promise<{ id: string }
                 <ShoppingCart size={20} />
                 Add to Cart
               </button>
-              <button className="w-full border-2 border-brand-green text-brand-green py-4 rounded-full font-black text-lg hover:bg-brand-green hover:text-white transition-all">
+              <button 
+                onClick={() => alert("Quick Buy coming soon")}
+                className="w-full border-2 border-brand-green text-brand-green py-4 rounded-full font-black text-lg hover:bg-brand-green hover:text-white transition-all"
+              >
                 Buy Now
               </button>
             </div>

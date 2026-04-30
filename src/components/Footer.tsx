@@ -22,7 +22,7 @@ export default function Footer() {
 
           {/* Column 2 */}
           <div>
-            <h4 className="font-bold text-sm mb-4 text-text-main">About iHerb</h4>
+            <h4 className="font-bold text-sm mb-4 text-text-main">About Purified Health</h4>
             <ul className="space-y-2 text-xs text-text-secondary">
               <li><Link href="#" className="hover:text-brand-green">About Us</Link></li>
               <li><Link href="#" className="hover:text-brand-green">Sustainability</Link></li>
@@ -40,7 +40,7 @@ export default function Footer() {
               <li><Link href="#" className="hover:text-brand-green">Best Sellers</Link></li>
               <li><Link href="#" className="hover:text-brand-green">Deals</Link></li>
               <li><Link href="#" className="hover:text-brand-green">New Products</Link></li>
-              <li><Link href="#" className="hover:text-brand-green">iHerb Blog</Link></li>
+              <li><Link href="#" className="hover:text-brand-green">Purified Health Blog</Link></li>
             </ul>
           </div>
 
@@ -65,7 +65,10 @@ export default function Footer() {
                 placeholder="Your email" 
                 className="bg-white border border-gray-300 rounded-l px-3 py-2 text-xs flex-grow focus:outline-none focus:border-brand-green"
               />
-              <button className="bg-brand-green text-white px-4 py-2 rounded-r text-xs font-bold hover:bg-opacity-90">
+              <button 
+                onClick={() => alert("Newsletter subscription coming soon")}
+                className="bg-brand-green text-white px-4 py-2 rounded-r text-xs font-bold hover:bg-opacity-90"
+              >
                 Join
               </button>
             </div>
@@ -80,7 +83,7 @@ export default function Footer() {
             <Link href="#" className="hover:text-brand-green">Accessibility</Link>
           </div>
           <div className="flex items-center gap-2">
-            <span>© {new Date().getFullYear()} iHerb Clone Demo. All Rights Reserved.</span>
+            <span>© {new Date().getFullYear()} Purified Health Clone Demo. All Rights Reserved.</span>
           </div>
         </div>
       </div>

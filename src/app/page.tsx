@@ -28,14 +28,14 @@ export default function Home() {
       
       <ProductSection 
         title="Trending Now" 
-        subtitle="The most popular items on iHerb right now." 
+        subtitle="The most popular items on Purified Health right now." 
         products={trendingProducts} 
       />
 
       <div className="container mx-auto px-4 max-w-[1440px]">
         <div className="bg-brand-green/5 rounded-xl p-8 flex flex-col md:flex-row items-center justify-between border border-brand-green/10">
           <div>
-            <h3 className="text-2xl font-black text-brand-green">Download the iHerb App</h3>
+            <h3 className="text-2xl font-black text-brand-green">Download the Purified Health App</h3>
             <p className="text-text-secondary">Get 20% OFF your first app order with code APP20</p>
           </div>
           <button className="bg-brand-green text-white px-8 py-3 rounded-full font-bold mt-4 md:mt-0 shadow-lg shadow-brand-green/20">

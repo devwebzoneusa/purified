@@ -16,6 +16,8 @@ const categoryProducts = [
 export default async function CategoryPage({ params }: { params: Promise<{ category: string }> }) {
   const { category } = await params;
 
+  if (!category) return <div className="p-20 text-center font-bold">Loading demo data...</div>;
+
   return (
     <div className="container mx-auto px-4 max-w-[1440px] py-8">
       <div className="flex gap-8">

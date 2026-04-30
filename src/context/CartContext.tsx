@@ -26,7 +26,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
 
   // Load from localStorage
   useEffect(() => {
-    const saved = localStorage.getItem('iherb_cart');
+    const saved = localStorage.getItem('purified_health_cart');
     if (saved) {
       try {
         setCartItems(JSON.parse(saved));
@@ -38,7 +38,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
 
   // Save to localStorage
   useEffect(() => {
-    localStorage.setItem('iherb_cart', JSON.stringify(cartItems));
+    localStorage.setItem('purified_health_cart', JSON.stringify(cartItems));
   }, [cartItems]);
 
   const addToCart = (item: Omit<CartItem, 'quantity'>) => {

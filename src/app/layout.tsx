@@ -11,8 +11,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "iHerb | Vitamins, Supplements, Natural Health Products",
-  description: "Cloned iHerb Demo - High-fidelity visual representation.",
+  title: "Purified Health | Vitamins, Supplements, Natural Health Products",
+  description: "Purified Health Demo - High-fidelity visual representation.",
 };
 
 import { CartProvider } from "@/context/CartContext";

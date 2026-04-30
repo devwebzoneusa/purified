@@ -21,7 +21,11 @@ export default function ProductSection({ title, subtitle, products }: ProductSec
             <h2 className="text-2xl font-black text-text-main">{title}</h2>
             {subtitle && <p className="text-sm text-text-secondary mt-1">{subtitle}</p>}
           </div>
-          <Link href="#" className="flex items-center text-sm font-bold text-brand-green hover:underline">
+          <Link 
+            href="#" 
+            onClick={(e) => { e.preventDefault(); alert("All products view coming soon"); }}
+            className="flex items-center text-sm font-bold text-brand-green hover:underline"
+          >
             View All <ChevronRight size={16} />
           </Link>
         </div>

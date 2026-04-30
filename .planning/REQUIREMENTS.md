@@ -27,13 +27,13 @@
 - [x] **PLP-03**: Implement sorting and pagination UI
 
 ### Product Detail Page (PDP)
-- [ ] **PDP-01**: Implement product image gallery and basic zoom
-- [ ] **PDP-02**: Implement product information (title, price, ratings, description)
-- [ ] **PDP-03**: Implement "Add to Cart" and "Buy Now" controls
+- [x] **PDP-01**: Implement product image gallery and basic zoom
+- [x] **PDP-02**: Implement product information (title, price, ratings, description)
+- [x] **PDP-03**: Implement "Add to Cart" and "Buy Now" controls
 
 ### Cart & State
-- [ ] **CART-01**: Implement local state for shopping cart (add/remove items)
-- [ ] **CART-02**: Implement Cart drawer or page UI with item summary and total
+- [x] **CART-01**: Implement local state for shopping cart (add/remove items)
+- [x] **CART-02**: Implement Cart drawer or page UI with item summary and total
 
 ## v2 Requirements
 - **AUTH-01**: User login and account management
@@ -66,11 +66,11 @@
 | PLP-01 | Phase 3 | Complete |
 | PLP-02 | Phase 3 | Complete |
 | PLP-03 | Phase 3 | Complete |
-| PDP-01 | Phase 4 | Pending |
-| PDP-02 | Phase 4 | Pending |
-| PDP-03 | Phase 4 | Pending |
-| CART-01 | Phase 5 | Pending |
-| CART-02 | Phase 5 | Pending |
+| PDP-01 | Phase 4 | Complete |
+| PDP-02 | Phase 4 | Complete |
+| PDP-03 | Phase 4 | Complete |
+| CART-01 | Phase 4 | Complete |
+| CART-02 | Phase 4 | Complete |
 
 **Coverage:**
 - v1 requirements: 17 total

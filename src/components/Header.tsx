@@ -5,6 +5,7 @@ import { Search, ShoppingCart, User, Globe, Menu } from 'lucide-react';
 import Link from 'next/link';
 
 import { useCart } from '@/context/CartContext';
+import Image from 'next/image';
 
 export default function Header() {
   const { cartCount } = useCart();
@@ -20,9 +21,15 @@ export default function Header() {
       <div className="container mx-auto px-4 py-3 flex items-center justify-between gap-4 max-w-[1440px]">
         {/* Logo */}
         <Link href="/" className="flex-shrink-0">
-          <div className="flex items-center gap-1">
-            <span className="text-brand-green font-black text-3xl tracking-tighter">iHerb</span>
-            <span className="text-[10px] text-brand-green font-bold self-start mt-1">®</span>
+          <div className="flex items-center gap-2">
+            <Image 
+              src="/logo.webp" 
+              alt="Purified Health Logo" 
+              width={160} 
+              height={40} 
+              className="h-10 w-auto object-contain"
+              priority
+            />
           </div>
         </Link>
 
@@ -42,11 +49,17 @@ export default function Header() {
 
         {/* Action Links */}
         <div className="flex items-center gap-6 text-text-main font-medium text-sm whitespace-nowrap">
-          <button className="flex items-center gap-1 hover:text-brand-green transition-colors cursor-pointer">
+          <button 
+            onClick={() => alert("Language & Currency settings coming soon")}
+            className="flex items-center gap-1 hover:text-brand-green transition-colors cursor-pointer"
+          >
             <Globe size={18} />
             <span>EN / ₹</span>
           </button>
-          <button className="flex items-center gap-1 hover:text-brand-green transition-colors cursor-pointer">
+          <button 
+            onClick={() => alert("Sign In feature coming soon")}
+            className="flex items-center gap-1 hover:text-brand-green transition-colors cursor-pointer"
+          >
             <User size={18} />
             <span>Sign In</span>
           </button>

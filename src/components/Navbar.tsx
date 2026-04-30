@@ -20,7 +20,10 @@ export default function Navbar() {
       <div className="container mx-auto px-4 py-1 flex items-center justify-between gap-8 max-w-[1440px]">
         <div className="flex items-center gap-6">
           {/* Shop All Dropdown */}
-          <button className="flex items-center gap-2 font-bold text-sm py-2 hover:text-brand-green transition-colors cursor-pointer group whitespace-nowrap">
+          <button 
+            onClick={() => alert("Category menu coming soon")}
+            className="flex items-center gap-2 font-bold text-sm py-2 hover:text-brand-green transition-colors cursor-pointer group whitespace-nowrap"
+          >
             <Menu size={18} />
             <span>Shop</span>
             <ChevronDown size={14} className="text-gray-400 group-hover:text-brand-green" />

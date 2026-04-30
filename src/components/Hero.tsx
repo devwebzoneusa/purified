@@ -25,7 +25,10 @@ export default function Hero() {
               >
                 Shop Now
               </Link>
-              <button className="border-2 border-brand-green text-brand-green px-8 py-3 rounded-full font-bold text-lg hover:bg-brand-green hover:text-white transition-all">
+              <button 
+                onClick={() => alert("Learn more about immune support coming soon")}
+                className="border-2 border-brand-green text-brand-green px-8 py-3 rounded-full font-bold text-lg hover:bg-brand-green hover:text-white transition-all"
+              >
                 Learn More
               </button>
             </div>

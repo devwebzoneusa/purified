@@ -106,7 +106,10 @@ export default function CartPage() {
               </div>
             </div>
 
-            <button className="w-full bg-brand-green text-white py-4 rounded-full font-black text-lg hover:bg-opacity-90 transition-opacity shadow-lg shadow-brand-green/20 flex items-center justify-center gap-2 mb-4">
+            <button 
+              onClick={() => alert("Checkout flow coming soon")}
+              className="w-full bg-brand-green text-white py-4 rounded-full font-black text-lg hover:bg-opacity-90 transition-opacity shadow-lg shadow-brand-green/20 flex items-center justify-center gap-2 mb-4"
+            >
               Proceed to Checkout
               <ChevronRight size={20} />
             </button>
